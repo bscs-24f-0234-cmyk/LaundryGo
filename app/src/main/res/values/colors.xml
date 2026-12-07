@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Official LaundryGo Color Palette -->
+    <color name="primary">#087E8B</color>
+    <color name="primary_dark">#065F69</color>
+    <color name="primary_light">#E0F2F4</color>
+    <color name="secondary">#55C6C0</color>
+    <color name="secondary_light">#E6F7F6</color>
+
+    <color name="background">#F5F7F8</color>
+    <color name="surface_card">#FFFFFF</color>
+    <color name="text_primary">#263746</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="text_hint">#94A3B8</color>
+
+    <!-- UI Neutrals & Borders -->
+    <color name="divider">#E2E8F0</color>
+    <color name="input_stroke">#CBD5E1</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- Semantic Status Colors -->
+    <color name="status_success">#16A34A</color>
+    <color name="status_success_bg">#DCFCE7</color>
+    <color name="status_warning">#D97706</color>
+    <color name="status_warning_bg">#FEF3C7</color>
+    <color name="status_error">#DC2626</color>
+    <color name="status_error_bg">#FEE2E2</color>
+</resources>

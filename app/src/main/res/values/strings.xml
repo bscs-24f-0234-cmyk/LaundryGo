@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LaundryGo</string>
+    <string name="app_tagline">Smart Laundry Pickup and Delivery</string>
+
+    <!-- Welcome Screen -->
+    <string name="welcome_title">Fresh Clothes Everyday!</string>
+    <string name="welcome_subtitle">We pick up, wash, iron, and deliver your clothes right to your doorstep.</string>
+    <string name="get_started">Get Started</string>
+    <string name="already_have_account">Already have an account?</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+
+    <!-- Login Screen -->
+    <string name="welcome_back">Welcome Back</string>
+    <string name="login_subtitle">Sign in to manage your laundry orders</string>
+    <string name="email_label">Email Address</string>
+    <string name="email_hint">user@example.com</string>
+    <string name="password_label">Password</string>
+    <string name="password_hint">Enter your password</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="dont_have_account">Don\'t have an account?</string>
+    <string name="reset_password_title">Reset Password</string>
+    <string name="reset_password_message">Enter your registered email address and we will send you a password reset link.</string>
+    <string name="send_reset_link">Send Reset Link</string>
+    <string name="cancel">Cancel</string>
+
+    <!-- Registration Screen -->
+    <string name="create_account">Create Account</string>
+    <string name="register_subtitle">Join LaundryGo for hassle-free laundry</string>
+    <string name="full_name_label">Full Name</string>
+    <string name="full_name_hint">Enter your full name</string>
+    <string name="phone_label">Phone Number</string>
+    <string name="phone_hint">+92 300 1234567</string>
+    <string name="confirm_password_label">Confirm Password</string>
+    <string name="confirm_password_hint">Re-enter your password</string>
+
+    <!-- Dashboard -->
+    <string name="hello_user_format">Hello, %1$s</string>
+    <string name="hero_title">Clean Clothes,\nHappy Life</string>
+    <string name="hero_subtitle">Schedule pickup in seconds</string>
+    <string name="book_now">Book Now</string>
+    <string name="quick_actions">Quick Actions</string>
+    <string name="book_laundry">Book Laundry</string>
+    <string name="track_order">Track Order</string>
+    <string name="order_history">Order History</string>
+    <string name="profile">Profile</string>
+    <string name="current_order_summary">Current Order Summary</string>
+    <string name="active_orders_label">Active Orders</string>
+    <string name="recent_orders">Recent Orders</string>
+    <string name="empty_orders_title">No Orders Yet</string>
+    <string name="empty_orders_subtitle">Your active and recent laundry orders will appear here once you book a service.</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_services">Services</string>
+    <string name="nav_orders">Orders</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Profile & Edit Profile -->
+    <string name="my_profile">My Profile</string>
+    <string name="edit_profile">Edit Profile</string>
+    <string name="save_changes">Save Changes</string>
+    <string name="address_label">Pickup / Delivery Address</string>
+    <string name="address_hint">Enter your street, house no., and city</string>
+    <string name="address_not_set">Address not set yet</string>
+    <string name="change_password">Change Password</string>
+    <string name="logout">Logout</string>
+    <string name="logout_confirm_title">Logout</string>
+    <string name="logout_confirm_message">Are you sure you want to log out of LaundryGo?</string>
+    <string name="profile_updated_success">Profile updated successfully.</string>
+    <string name="password_reset_sent">Password reset email sent. Please check your inbox.</string>
+
+    <!-- Shared Integration Placeholders -->
+    <string name="module_in_progress_title">Module Under Development</string>
+    <string name="firebase_not_configured">Firebase is not configured yet. Add app/google-services.json following FIREBASE_SETUP.md to enable live authentication and database.</string>
+</resources>

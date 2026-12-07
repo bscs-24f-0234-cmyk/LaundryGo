@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Soft circular backdrop -->
+    <path
+        android:fillColor="@color/primary_light"
+        android:pathData="M60,8 A52,52 0 1,0 60,112 A52,52 0 1,0 60,8 Z" />
+    <!-- Washing machine body -->
+    <path
+        android:fillColor="@color/white"
+        android:strokeColor="@color/primary"
+        android:strokeWidth="3"
+        android:pathData="M32,26 L88,26 C91.3,26 94,28.7 94,32 L94,88 C94,91.3 91.3,94 88,94 L32,94 C28.7,94 26,91.3 26,88 L26,32 C26,28.7 28.7,26 32,26 Z" />
+    <!-- Top control strip -->
+    <path
+        android:fillColor="@color/secondary_light"
+        android:pathData="M28,28 L92,28 L92,41 L28,41 Z" />
+    <!-- Control buttons -->
+    <path
+        android:fillColor="@color/primary"
+        android:pathData="M38,34.5 A3,3 0 1,0 38,34.6 Z" />
+    <path
+        android:fillColor="@color/secondary"
+        android:pathData="M48,34.5 A3,3 0 1,0 48,34.6 Z" />
+    <path
+        android:fillColor="@color/primary"
+        android:pathData="M68,33 L84,33 C85,33 85,36 84,36 L68,36 C67,36 67,33 68,33 Z" />
+    <!-- Drum outer ring -->
+    <path
+        android:fillColor="@color/primary_light"
+        android:strokeColor="@color/primary"
+        android:strokeWidth="3"
+        android:pathData="M60,47 A20,20 0 1,0 60,87 A20,20 0 1,0 60,47 Z" />
+    <!-- Water wave inside drum -->
+    <path
+        android:fillColor="@color/secondary"
+        android:pathData="M43,69 C48,65 55,73 61,69 C67,65 73,71 77,68 A17,17 0 0,1 43,69 Z" />
+</vector>

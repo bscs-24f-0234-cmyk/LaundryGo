@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="72dp"
+    android:height="72dp"
+    android:viewportWidth="72"
+    android:viewportHeight="72">
+    <!-- Hanger hook & shoulders -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M36,16 C36,12.5 39,10 42,11.5 C44.5,12.8 44,16.5 40.5,18.5 L36,21 L18,32 L54,32 L36,21" />
+    <!-- Laundry basket / bag -->
+    <path
+        android:fillColor="#55C6C0"
+        android:pathData="M22,32 L50,32 L47,54 C46.8,55.7 45.3,57 43.6,57 L28.4,57 C26.7,57 25.2,55.7 25,54 Z" />
+    <!-- Drum circle detail -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M36,38 A6.5,6.5 0 1,0 36,51 A6.5,6.5 0 1,0 36,38 Z" />
+    <path
+        android:fillColor="#087E8B"
+        android:pathData="M36,41 A3.5,3.5 0 1,0 36,48 A3.5,3.5 0 1,0 36,41 Z" />
+</vector>
