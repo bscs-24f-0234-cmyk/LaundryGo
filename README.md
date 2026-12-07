@@ -12,8 +12,8 @@ LaundryGo is a native Android application built with **Java**, **XML**, **Fireba
 
 | Member | Assigned Module | Status |
 | :--- | :--- | :--- |
-| **Hasan Imran** (Member 1) | UI Design, Theme, Splash, Welcome, Login, Registration, Firebase Auth, Customer Dashboard, Profile & Edit Profile, Navigation, Validation | **Completed** |
-| **Maheen Malik / Waseem Amin / Ume Habiba** (Members 2–4) | Laundry Services & Booking (M2), Order Tracking & History (M3), Admin Panel, Notifications & Integration (M4) | **Ready for Integration** |
+| **Maheen Malik** (Member 1) | UI Design, Theme, Splash, Welcome, Login, Registration, Firebase Auth, Customer Dashboard, Profile & Edit Profile, Navigation, Validation | **Completed** |
+| **Hasan Imran / Waseem Amin / Ume Habiba** (Members 2–4) | Laundry Services & Booking (M2), Order Tracking & History (M3), Admin Panel, Notifications & Integration (M4) | **Ready for Integration** |
 
 *(See [TEAM_INTEGRATION_GUIDE.md](TEAM_INTEGRATION_GUIDE.md) for exact module boundaries and integration hooks.)*
 
